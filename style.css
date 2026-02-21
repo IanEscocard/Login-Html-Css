@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+    text-decoration: none;
+    border: none;
+    outline: none;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: #42166e;
+    background-image: url("./imagen_login/img.jpg");
+}
+
+.container{
+    max-width: 420px;
+    width: 100%;
+    background-color: transparent;
+    border: 2px solid rgba(255,255,255, .2);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    border-radius: 10px;
+    color: #fff;
+    padding: 30px 40px;
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    transition: backdrop-filter 1s ease, box-shadow 1s ease;
+}
+
+.container:hover{
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.container h1{
+    text-align: center;
+    font-size: 36px;
+}
+
+.estilo-input{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.estilo-input input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    color: #fff;
+    font-size: 16px;
+    padding: 20px 45px 20px 20px;
+    border: 2px solid rgba(255,255,255, .2);
+    border-radius: 40px;
+}
+
+.estilo-input input::placeholder{
+    color: #fff;
+}
+
+.estilo-input i{
+    position: absolute;
+    font-size: 20px;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.estilo-lembrar{
+    display: flex;
+    justify-content: space-between;
+    margin: -15px 0 15px;
+}
+
+.estilo-lembrar label input{
+    accent-color: #fff;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.estilo-lembrar a {
+    color: #fff;
+}
+
+.estilo-lembrar a:hover{
+    text-decoration: underline;
+}
+
+button{
+    width: 100%;
+    height: 50px;
+    background-color: #fff;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    transition: 1s;
+}
+
+button:hover{
+    background-color: transparent;
+    border: 2px solid rgba(255,255,255, .2);
+    color: #fff;
+}
+
+.registro{
+    font-size: 15px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.registro a{
+    color: #fff;
+    font-weight: 500;
+}
+
+.registro a:hover{
+    text-decoration: underline;
+}
